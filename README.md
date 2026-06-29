@@ -57,7 +57,7 @@ I'm a final-year Computer Science (Artificial Intelligence) student passionate a
 
 💻 **GitHub:** https://github.com/Vienna3007
 
-🧩 **LeetCode:** https://leetcode.com/your-username/
+🧩 **LeetCode:** https://leetcode.com/Vienna_3007/
 
 ---
 

@@ -1,64 +1,65 @@
-![Profile Views](https://komarev.com/ghpvc/?username=Vienna3007&color=0e75b6&style=flat)
+# Hi, I'm Pydi Sri Vaishnavi 👋
 
-![GitHub followers](https://img.shields.io/github/followers/Vienna3007?label=Followers&style=social)
+### Computer Science (AI) Student | Software Developer | Building AI-Powered Applications
 
-# Hi there, I'm Pydi Sri Vaishnavi 👋
+I'm a final-year B.Tech student specializing in **Computer Science & Artificial Intelligence** with a passion for building software that solves real-world problems.
 
-### AI Enthusiast | Software Developer | Final Year CSE (Artificial Intelligence)
+My interests lie at the intersection of **Artificial Intelligence**, **Software Development**, and **Developer Productivity**. I enjoy turning ideas into practical applications while continuously improving my problem-solving skills through Data Structures & Algorithms.
 
-I'm a final-year Computer Science (Artificial Intelligence) student passionate about building AI-powered applications and software solutions. I enjoy solving real-world problems through technology and continuously improving my skills in Software Development, Artificial Intelligence, and Data Structures & Algorithms.
+---
 
-🌱 **Currently Learning**
+## 🚀 What I'm Currently Working On
 
-* Large Language Models (LLMs)
-* AI Engineering
-* Full-Stack Development
-* System Design
-* Cloud Technologies
-
-🎯 **Current Goals**
-
-* Build impactful AI-powered developer tools
-* Strengthen DSA and problem-solving skills
-* Contribute to open-source projects
-* Secure a Software Development / AI Engineering role
+* 🤖 Building AI-powered developer tools
+* 📚 Strengthening Data Structures & Algorithms
+* 🧠 Exploring LLMs, AI Engineering & System Design
+* 🌐 Developing full-stack AI applications
 
 ---
 
 ## 💻 Tech Stack
 
-### Languages
+**Languages**
 
 `Python` • `Java` • `C++` • `JavaScript` • `SQL`
 
-### Web Development
+**Frontend**
 
-`HTML5` • `CSS3` • `React` • `Streamlit` • `Flask`
+`HTML5` • `CSS3` • `React` • `Streamlit`
 
-### AI & Machine Learning
+**Backend**
 
-`Google Gemini API` • `Hugging Face` • `Transformers` • `Scikit-learn` • `NLP`
+`Flask` • `SQLite` • `Firebase`
 
-### Databases
+**AI & Machine Learning**
 
-`SQLite` • `Firebase`
+`Google Gemini API` • `Transformers` • `Hugging Face` • `Scikit-learn` • `NLP`
 
-### Tools
+**Tools**
 
 `Git` • `GitHub` • `VS Code` • `Android Studio` • `Postman`
 
 ---
 
-## 📫 Connect With Me
+## 🎯 Current Goals
 
-📧 **Email:** [pydi.sreevaishnavi2006@gmail.com](mailto:pydi.sreevaishnavi2006@gmail.com)
+* Build impactful AI applications with real-world use cases
+* Master Data Structures & Algorithms for technical interviews
+* Contribute to open-source projects
+* Grow as a Software Engineer and AI Developer
+
+---
+
+## 📫 Let's Connect
+
+📧 **Email:** **[pydi.sreevaishnavi2006@gmail.com](mailto:pydi.sreevaishnavi2006@gmail.com)**
 
 💼 **LinkedIn:** https://linkedin.com/in/pydisrivaishnavi
 
 💻 **GitHub:** https://github.com/Vienna3007
 
-🧩 **LeetCode:** https://leetcode.com/Vienna_3007/
+🧩 **LeetCode:** https://leetcode.com/u/Vienna_3007/
 
 ---
 
-> *"Building practical AI solutions, learning continuously, and growing into a software engineer who creates technology that makes a difference."*
+> **"Code with purpose. Learn continuously. Build solutions that make an impact."**
